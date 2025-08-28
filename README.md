@@ -2,7 +2,7 @@
 
 A Node.js TypeScript project implementing the Observer pattern with specialized domain emitters for managing business events across the application.
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 src/
@@ -26,7 +26,7 @@ src/
 └── index.ts                     # Main application entry point
 ```
 
-## ✨ Key Features
+## Key Features
 
 - **Domain-Specific Emitters**: Specialized emitters for different business domains (Order, Payment)
 - **Observer Pattern**: Clean separation between event emission and handling
@@ -35,7 +35,7 @@ src/
 - **Modular Architecture**: Clear separation of concerns between emitters, observers, and services
 - **Event-Driven Design**: Asynchronous event processing with proper error handling
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Install Dependencies
 ```bash
@@ -58,7 +58,7 @@ npm test
 npm run test:watch
 ```
 
-## 📖 Usage Examples
+## Usage Examples
 
 ### Domain Emitters
 
@@ -111,7 +111,7 @@ orderEmitter.subscribeToOrderPlaced(emailObserver);
 orderEmitter.subscribeToOrderPlaced(paymentObserver);
 ```
 
-## 🏛️ Architecture Overview
+## Architecture Overview
 
 ### Base Emitter
 The `BaseEmitter` abstract class provides the core event management functionality:
@@ -150,7 +150,7 @@ The project uses TypeScript with strict configuration:
 - **Path Mapping**: Configured for clean imports
 - **Source Maps**: Enabled for debugging
 
-## 🧪 Testing
+## Testing
 
 The project includes Jest configuration for testing:
 - TypeScript support with ts-jest
@@ -158,7 +158,7 @@ The project includes Jest configuration for testing:
 - Watch mode for development
 - Path mapping support
 
-## 📝 Adding New Features
+## Adding New Features
 
 ### 1. New Event Types
 Add to `EventType` enum in `base-event.ts`:
